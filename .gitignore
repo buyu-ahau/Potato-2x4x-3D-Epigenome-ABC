@@ -1,0 +1,31 @@
+# OS & editor files
+.DS_Store
+Thumbs.db
+*~
+*.swp
+.vscode/
+.idea/
+
+# R artifacts
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj
+
+# Local data & generated outputs
+data/
+results/
+_qa_preview/
+*.rds
+*.sqlite
+*.bw
+*.bigWig
+*.bam
+*.bai
+*.cool
+*.mcool
+*.fq.gz
+*.fastq.gz
+*.tar.gz
+*.zip
